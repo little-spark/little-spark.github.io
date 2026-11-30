@@ -1,0 +1,16 @@
+<head>
+<script src="https://kestrel.idxhome.com/ihf-kestrel.js"></script>
+<script>
+	window.ihfKestrel = window.ihfKestrel || {};
+	ihfKestrel.config = {
+		platform: "custom",
+		authenticationToken: "2EABDD04-FB2C-2363-CFD9308CEC6F27C7",
+	};
+</script>
+</head>
+
+<body>
+<script>
+	document.currentScript.replaceWith(ihfKestrel.render());
+</script>
+</body>
